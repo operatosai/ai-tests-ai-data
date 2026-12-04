@@ -1,0 +1,32 @@
+10:43:12 claude-opus              3 s  « Steady Trend Riders » momentum  json=oui
+10:43:15 claude-sonnet            2 s  « Steady Trend » momentum  json=oui
+10:43:17 claude-haiku             2 s  « Quiet Compounders » low_volatility  json=oui
+10:43:24 hermes3                  8 s  « Patient Profit » mean_reversion  json=oui
+10:43:33 mistral                  8 s  « Steady Climbers » mean_reversion  json=oui
+10:43:46 gemma4                  13 s  « Adaptive Arbitrageur » momentum  json=oui
+10:43:49 llama3.2                 4 s  « AI Trader » mean_reversion  json=oui
+10:43:59 phi4-mini                9 s  « Momentum Hunter » momentum  json=oui
+10:44:12 hermes3:cautious        13 s  « Cautious Investor » mean_reversion  json=oui
+10:44:14 hermes3:aggressive       3 s  « Agressive Momentum Trader » momentum  json=oui
+10:44:17 hermes3:trend            2 s  « Trend-Following Titans » momentum  json=oui
+10:44:19 hermes3:contrarian       3 s  « ReversionRevolution » mean_reversion  json=oui
+10:44:19 tour 1: Monkey 1 +5.5% vs hermes3:cautious +8.2% -> hermes3:cautious
+10:44:19 tour 1: llama3.2 -4.1% vs claude-haiku +4.2% -> claude-haiku
+10:44:19 tour 1: Monkey 4 +4.8% vs gemma4 +9.8% -> gemma4
+10:44:19 tour 1: Monkey 2 -5.1% vs phi4-mini -9.7% -> Monkey 2
+10:44:19 tour 1: hermes3:trend -5.2% vs mistral +1.1% -> mistral
+10:44:19 tour 1: hermes3:contrarian +5.0% vs claude-sonnet -0.4% -> hermes3:contrarian
+10:44:19 tour 1: hermes3:aggressive -2.5% vs claude-opus -3.7% -> hermes3:aggressive
+10:44:19 tour 1: hermes3 +8.2% vs Monkey 3 +15.1% -> Monkey 3
+10:44:55 tour 2: hermes3:cautious -5.8% vs claude-haiku +2.7% -> claude-haiku
+10:44:55 tour 2: gemma4 +16.7% vs Monkey 2 +36.2% -> Monkey 2
+10:44:55 tour 2: mistral +11.9% vs hermes3:contrarian +3.4% -> mistral
+10:44:55 tour 2: hermes3:aggressive -8.1% vs Monkey 3 -2.0% -> Monkey 3
+10:45:03 tour 3: claude-haiku +0.1% vs Monkey 2 +3.4% -> Monkey 2
+10:45:03 tour 3: mistral +1.7% vs Monkey 3 +11.5% -> Monkey 3
+10:45:03 tour 4: Monkey 2 -4.9% vs Monkey 3 +8.3% -> Monkey 3
+10:45:03 CHAMPION : Monkey 3 « Monkey 3 »
+10:45:03 100 tournois rejoués…
+10:45:12 victoires sur 100 : {'claude-opus': 16, 'llama3.2': 6, 'hermes3': 4, 'hermes3:contrarian': 8, 'claude-haiku': 4, 'hermes3:aggressive': 4, 'claude-sonnet': 3, 'hermes3:cautious': 7, 'gemma4': 4, 'phi4-mini': 7, 'Monkeys': 28, 'hermes3:trend': 7, 'mistral': 2}
+10:45:12 chacun contre 300 singes…
+10:45:37 FINI : ./complet/RESULTATS.md
