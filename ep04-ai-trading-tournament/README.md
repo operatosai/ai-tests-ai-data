@@ -1,6 +1,6 @@
 # Episode 4: AI vs AI, who's the best trader? (the honest answer)
 
-Video: __LIEN_VIDEO__
+Video: https://youtu.be/fVXNdOY2kMg
 
 12 AIs and 4 "monkeys" (random strategies) played a knockout trading tournament with **fake money** (1,000 fake dollars each) on **real past daily prices** of 40 large US stocks (2010-2025). Stock names and dates were hidden from the AIs.
 
